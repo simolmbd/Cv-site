@@ -1,0 +1,83 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Sidebar */
+.sidebar {
+  position: fixed;
+  width: 250px;
+  height: 100%;
+  background: #0d1b2a;
+  color: white;
+  padding: 20px;
+}
+
+.sidebar img {
+  width: 120px;
+  border-radius: 50%;
+  margin-bottom: 10px;
+}
+
+.sidebar h3 {
+  font-size: 18px;
+}
+
+.sidebar nav a {
+  display: block;
+  color: white;
+  margin: 15px 0;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.sidebar nav a:hover {
+  color: #00b4d8;
+}
+
+/* Main */
+.main-content {
+  margin-left: 250px;
+  padding: 30px;
+}
+
+.section {
+  margin-bottom: 60px;
+  animation: fadeIn 1s ease;
+}
+
+h1 span {
+  color: #00b4d8;
+}
+
+/* Cards */
+.card {
+  padding: 15px;
+  margin: 10px 0;
+  border-left: 4px solid #00b4d8;
+  background: #f8f9fa;
+}
+
+/* Skills */
+.skill {
+  margin: 15px 0;
+}
+
+.bar {
+  background: #ddd;
+  height: 8px;
+}
+
+.bar div {
+  background: #00b4d8;
+  height: 100%;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from {opacity: 0;}
+  to {opacity: 1;}
+}
